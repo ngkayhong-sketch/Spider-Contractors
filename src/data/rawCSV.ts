@@ -1,0 +1,56 @@
+export const RAW_INITIAL_CSV = `""
+"Key propositions"
+"How will you make your customers' life happier?"
+"Able to focus on more important things like keeping clients happy by building better relationship"
+"healthy cashflow and less stress"
+"Keep employees/workers happy when they get paid on time"
+
+""
+"Key partners"
+"What are your key partners to get competitive advantage?"
+"Construction companies"
+"MCST / Subcontractors"
+
+""
+"Key activities"
+"What are the key steps to move ahead to your customers?"
+"turning written hardcopy timesheets into billable digital  invoice"
+"verify timesheets by clients"
+"track collectiions and automatic chase for payments"
+"automate and human to check billing details is correct "
+"Automatic alerts for overdue and other major cases"
+
+""
+"Customer segments"
+"Who are your customers? Describe your target audience in a couple of words."
+"My customers are managing agents of buildings and construction companies"
+
+""
+"Customer relationships"
+"How often will you interact with your customers?"
+"Weekly"
+
+""
+"Key resources"
+"What resources do you need to make your idea work?"
+"Investor's Money  (Prof Roh's money?)"
+"Technologies to automate this process"
+
+""
+"Channels"
+"How are you going to reach your customers?"
+"Newspaper"
+"Word of mouth"
+
+""
+"Revenue Streams"
+"How much are you planning to earn in a certain period? Compare your costs and revenues."
+"Revenue targeted would be $10000 in the first week, projected to grow 20%.   Cost would be 20% of revenue."
+"Cost would be 20% on manpower, 50% on tools and 30% on marketing, total cost not exceeding 50% of revenue."
+
+""
+"Cost Structure"
+"How much are you planning to spend on the product development and marketing for a certain period?"
+"5 percent of revenue "
+
+"Source: Strategyzer AG | License: CC By-SA 3.0","https://www.strategyzer.com/canvas/business-model-canvas, https://creativecommons.org/licenses/by-sa/3.0/"`;

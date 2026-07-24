@@ -1,0 +1,6 @@
+{
+  "name": "Business Model Canvas Studio",
+  "description": "Interactive Business Model Canvas studio with CSV importer/exporter, financial projection tools, and AI business advisor based on Timesheet Automation data.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
